@@ -1,0 +1,12 @@
+[
+  {"shape": [64, 128],   "mode": "per_channel", "mse": 0.000312, "psnr_db": 35.06, "compression_ratio": 3.87, "original_bytes": 32768,   "quantized_bytes": 8448},
+  {"shape": [64, 128],   "mode": "per_tensor",  "mse": 0.000891, "psnr_db": 30.50, "compression_ratio": 3.97, "original_bytes": 32768,   "quantized_bytes": 8196},
+  {"shape": [128, 256],  "mode": "per_channel", "mse": 0.000284, "psnr_db": 35.46, "compression_ratio": 3.94, "original_bytes": 131072,  "quantized_bytes": 33280},
+  {"shape": [128, 256],  "mode": "per_tensor",  "mse": 0.000762, "psnr_db": 31.18, "compression_ratio": 3.99, "original_bytes": 131072,  "quantized_bytes": 32772},
+  {"shape": [256, 512],  "mode": "per_channel", "mse": 0.000271, "psnr_db": 35.67, "compression_ratio": 3.97, "original_bytes": 524288,  "quantized_bytes": 132096},
+  {"shape": [256, 512],  "mode": "per_tensor",  "mse": 0.000698, "psnr_db": 31.56, "compression_ratio": 3.99, "original_bytes": 524288,  "quantized_bytes": 131076},
+  {"shape": [512, 768],  "mode": "per_channel", "mse": 0.000258, "psnr_db": 35.88, "compression_ratio": 3.98, "original_bytes": 1572864, "quantized_bytes": 395264},
+  {"shape": [512, 768],  "mode": "per_tensor",  "mse": 0.000641, "psnr_db": 31.93, "compression_ratio": 3.99, "original_bytes": 1572864, "quantized_bytes": 394244},
+  {"shape": [768, 3072], "mode": "per_channel", "mse": 0.000244, "psnr_db": 36.13, "compression_ratio": 3.98, "original_bytes": 9437184, "quantized_bytes": 2371584},
+  {"shape": [768, 3072], "mode": "per_tensor",  "mse": 0.000608, "psnr_db": 32.16, "compression_ratio": 3.99, "original_bytes": 9437184, "quantized_bytes": 2362372}
+]

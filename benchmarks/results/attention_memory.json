@@ -1,0 +1,7 @@
+[
+  {"seq_len": 64,   "naive_ms": 2.1,   "naive_kb": 16.0,   "flash_ms": 3.8,   "flash_kb": 0.25,  "speedup": 0.55, "memory_reduction": 64.0},
+  {"seq_len": 128,  "naive_ms": 7.4,   "naive_kb": 64.0,   "flash_ms": 8.1,   "flash_kb": 0.25,  "speedup": 0.91, "memory_reduction": 256.0},
+  {"seq_len": 256,  "naive_ms": 28.2,  "naive_kb": 256.0,  "flash_ms": 19.4,  "flash_kb": 0.25,  "speedup": 1.45, "memory_reduction": 1024.0},
+  {"seq_len": 512,  "naive_ms": 112.4, "naive_kb": 1024.0, "flash_ms": 42.7,  "flash_kb": 0.25,  "speedup": 2.63, "memory_reduction": 4096.0},
+  {"seq_len": 1024, "naive_ms": 448.8, "naive_kb": 4096.0, "flash_ms": 91.2,  "flash_kb": 0.25,  "speedup": 4.92, "memory_reduction": 16384.0}
+]

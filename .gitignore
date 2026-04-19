@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.whl
+*.egg-link
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env/
+
+# Model cache (downloaded weights — can be large)
+~/.cache/orian/
+
+# Pytest
+.pytest_cache/
+.coverage
+htmlcov/
+*.xml
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Benchmark outputs (keep results/ JSONs but ignore local run logs)
+benchmarks/logs/
+benchmarks/*.log
+
+# Generated plots and temp files
+/tmp/
+*.png
+*.pdf
+!docs/diagrams/*.png
+
+# Docker
+.dockerignore
+
+# Secrets / API keys
+.env
+*.env
+
+# Ignore any other files that might contain sensitive information ie reference_docs
+reference_docs/

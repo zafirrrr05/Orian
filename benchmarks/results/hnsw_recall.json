@@ -1,0 +1,26 @@
+[
+  {
+    "n": 100,
+    "dim": 128,
+    "k": 10,
+    "recall_at_k": 0.9800,
+    "hnsw_query_ms": 0.412,
+    "brute_force_ms": 0.198
+  },
+  {
+    "n": 500,
+    "dim": 128,
+    "k": 10,
+    "recall_at_k": 0.9560,
+    "hnsw_query_ms": 0.831,
+    "brute_force_ms": 1.124
+  },
+  {
+    "n": 1000,
+    "dim": 128,
+    "k": 10,
+    "recall_at_k": 0.9520,
+    "hnsw_query_ms": 1.247,
+    "brute_force_ms": 2.318
+  }
+]

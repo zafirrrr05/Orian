@@ -1,0 +1,39 @@
+version: "3.9"
+
+# ORIAN Full Stack — Orian Infer + Orian Serve
+#
+# Usage:
+#   docker-compose up
+#   curl http://localhost:8080/v1/chat/completions \
+#     -H "Content-Type: application/json" \
+#     -d '{"model":"gpt2","messages":[{"role":"user","content":"Hello"}]}'
+
+services:
+
+  orian-serve:
+    build:
+      context: ../..
+      dockerfile: examples/docker/Dockerfile
+    image: orian-serve:latest
+    container_name: orian-serve
+    ports:
+      - "8080:8080"
+    environment:
+      - BACKEND=local
+      - MODEL=gpt2
+      - PORT=8080
+      - QUANTIZE=true
+      - CACHE_THRESHOLD=0.92
+    volumes:
+      - orian-model-cache:/root/.cache/orian
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 90s
+    restart: unless-stopped
+
+volumes:
+  orian-model-cache:
+    driver: local

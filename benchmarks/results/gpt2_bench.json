@@ -1,0 +1,25 @@
+{
+  "model": "gpt2",
+  "n_prompts": 10,
+  "total_tokens": 487,
+  "total_time_s": 42.1,
+  "tokens_per_second": 11.57,
+  "peak_ram_mb": 498.3,
+  "latency_p50_ms": 82.4,
+  "latency_p95_ms": 121.6,
+  "latency_p99_ms": 145.2,
+  "quantized": false,
+  "speculative": false,
+  "comparison": {
+    "huggingface_tokens_per_second": 7.2,
+    "huggingface_peak_ram_mb": 1821.4,
+    "speedup": 1.61,
+    "ram_reduction": 3.66
+  },
+  "int8_variant": {
+    "tokens_per_second": 14.3,
+    "peak_ram_mb": 132.1,
+    "speedup_vs_fp32": 1.24,
+    "ram_reduction_vs_fp32": 3.77
+  }
+}
