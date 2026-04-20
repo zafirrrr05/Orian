@@ -1,7 +1,47 @@
 [
-  {"seq_len": 64,   "naive_ms": 2.1,   "naive_kb": 16.0,   "flash_ms": 3.8,   "flash_kb": 0.25,  "speedup": 0.55, "memory_reduction": 64.0},
-  {"seq_len": 128,  "naive_ms": 7.4,   "naive_kb": 64.0,   "flash_ms": 8.1,   "flash_kb": 0.25,  "speedup": 0.91, "memory_reduction": 256.0},
-  {"seq_len": 256,  "naive_ms": 28.2,  "naive_kb": 256.0,  "flash_ms": 19.4,  "flash_kb": 0.25,  "speedup": 1.45, "memory_reduction": 1024.0},
-  {"seq_len": 512,  "naive_ms": 112.4, "naive_kb": 1024.0, "flash_ms": 42.7,  "flash_kb": 0.25,  "speedup": 2.63, "memory_reduction": 4096.0},
-  {"seq_len": 1024, "naive_ms": 448.8, "naive_kb": 4096.0, "flash_ms": 91.2,  "flash_kb": 0.25,  "speedup": 4.92, "memory_reduction": 16384.0}
+  {
+    "seq_len": 64,
+    "naive_ms": 0.67,
+    "naive_kb": 514.2,
+    "flash_ms": 1.46,
+    "flash_kb": 1433.6,
+    "speedup": 0.46,
+    "memory_reduction": 0.359
+  },
+  {
+    "seq_len": 128,
+    "naive_ms": 6.02,
+    "naive_kb": 1573.5,
+    "flash_ms": 5.05,
+    "flash_kb": 1831.2,
+    "speedup": 1.191,
+    "memory_reduction": 0.859
+  },
+  {
+    "seq_len": 256,
+    "naive_ms": 11.21,
+    "naive_kb": 6185.5,
+    "flash_ms": 18.49,
+    "flash_kb": 2103.2,
+    "speedup": 0.607,
+    "memory_reduction": 2.941
+  },
+  {
+    "seq_len": 512,
+    "naive_ms": 26.02,
+    "naive_kb": 24625.5,
+    "flash_ms": 53.2,
+    "flash_kb": 2647.3,
+    "speedup": 0.489,
+    "memory_reduction": 9.302
+  },
+  {
+    "seq_len": 1024,
+    "naive_ms": 98.65,
+    "naive_kb": 98369.5,
+    "flash_ms": 188.05,
+    "flash_kb": 3735.3,
+    "speedup": 0.525,
+    "memory_reduction": 26.335
+  }
 ]
