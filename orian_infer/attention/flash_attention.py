@@ -44,7 +44,7 @@ def naive_attention(
     """
     head_dim = q.shape[-1]
     if scale is None:
-        scale = 1.0 / np.sqrt(head_dim)
+        scale = np.float32(1.0 / np.sqrt(head_dim))
 
     # Handle grouped-query attention: broadcast KV heads to match Q heads
     n_heads = q.shape[1]
@@ -63,11 +63,12 @@ def naive_attention(
 
     # Numerically stable softmax along last axis
     scores = scores - scores.max(axis=-1, keepdims=True)
-    attn_weights = np.exp(scores)
-    attn_weights = attn_weights / (attn_weights.sum(axis=-1, keepdims=True) + 1e-10)
+    attn_weights = np.exp(scores).astype(np.float32)
+    attn_weights = attn_weights / (attn_weights.sum(axis=-1, keepdims=True) + np.float32(1e-10))
 
     # (batch, n_heads, seq_len, head_dim)
-    return np.matmul(attn_weights, v)
+    out = np.matmul(attn_weights, v)
+    return out.astype(np.float32)
 
 
 def flash_attention(
