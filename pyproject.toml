@@ -17,6 +17,7 @@ infer = [
     "matplotlib>=3.7",
     "requests>=2.31",
     "pytest>=7.4",
+    "regex"
 ]
 serve = [
     "numpy>=1.24",
@@ -37,6 +38,7 @@ all = [
     "psutil>=5.9",
     "httpx>=0.27",
     "pytest>=7.4",
+    "regex"
 ]
 
 [tool.setuptools.packages.find]

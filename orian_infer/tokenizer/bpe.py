@@ -10,7 +10,7 @@ GPT-2 uses a byte-level BPE where each byte is mapped to a unicode character
 via a fixed byte-to-unicode table. This avoids the need for <unk> tokens.
 """
 
-import re
+import regex as re
 from orian_infer.tokenizer.vocab import load_vocab_and_merges
 
 
